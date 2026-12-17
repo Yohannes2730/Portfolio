@@ -75,6 +75,48 @@ const skills = [
 ]
 
 const projects = [
+
+  {
+  name: 'Pharma_Net',
+  type: 'BACKEND / HEALTHCARE / 2026',
+  text: 'A healthcare and pharmacy management platform designed to connect patients with pharmacies and streamline pharmacy operations. Features secure authentication, email OTP verification, role-based access control, pharmacy registration and approval workflows, medicine catalog and inventory management, prescription uploads, nearby pharmacy discovery, and prescription pickup and delivery request management. Built with a modular NestJS and Fastify backend, PostgreSQL for relational data management, Redis for OTP rate limiting, Docker for containerization, and Nginx for reverse proxy routing.',
+  tags: [
+    'NestJS',
+    'Fastify',
+    'TypeScript',
+    'Better Auth',
+    'Prisma',
+    'PostgreSQL',
+    'Redis',
+    'Docker',
+    'Nginx',
+  ],
+  accent: 'teal',
+  github:
+    'https://github.com/Yohannes2730/Pharma_Net',
+},
+
+{
+  name: 'MyPlane',
+  type: 'FULL-STACK / PRODUCTIVITY / 2026',
+  text: 'A personal planning and reminder platform designed to help users organize daily, weekly, monthly, and annual activities. Designed with recurring schedules, configurable reminders, background job processing, and web push notifications. Built around a modular NestJS and Fastify backend with a Next.js frontend, PostgreSQL for data management, Prisma ORM, Redis and BullMQ for asynchronous job processing, and Docker and Nginx for deployment infrastructure.',
+  tags: [
+    'NestJS',
+    'Fastify',
+    'Next.js',
+    'TypeScript',
+    'Better Auth',
+    'Prisma',
+    'PostgreSQL',
+    'Redis',
+    'BullMQ',
+    'Web Push',
+    'Docker',
+    'Nginx',
+  ],
+  accent: 'violet',
+  github: 'https://github.com/Yohannes2730/MyPlane.git',
+},
   {
   name: 'Online Registration System',
   type: 'FULL-STACK / 2026',
@@ -141,24 +183,6 @@ tags: [
 accent: 'blue',
 github: 'https://github.com/Yohannes2730/E-commerce-Backend-System-.git',
 },
-{
-  name: 'AthaNex',
-  type: 'FULL-STACK / 2025',
-  text: 'A digital healthcare and e-prescription platform designed to connect patients, doctors, hospitals, and pharmacies. Focused on secure electronic prescription management, medicine availability search, pharmacy inventory tracking, prescription-based ordering, medication tracking, and notifications. Originally designed with the MERN stack, JWT authentication, role-based access control, and Docker, with a roadmap for future microservices architecture.',
-  tags: [
-    'MongoDB',
-    'Express.js',
-    'React',
-    'Node.js',
-    'JWT',
-    'OAuth 2.0',
-    'REST APIs',
-    'Docker',
-    'GitHub Actions',
-  ],
-  accent: 'teal',
-  github: 'https://github.com/Yohannes2730/Prescription-Management-System.git',
-}
 
 ]
 
