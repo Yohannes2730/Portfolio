@@ -182,7 +182,7 @@ tags: [
 ],
 accent: 'blue',
 github: 'https://github.com/Yohannes2730/E-commerce-Backend-System-.git',
-},
+}
 
 ]
 
